@@ -52,7 +52,7 @@ Also similar, for example an image will become:
 <img src="{% static 'q_answering/image.png' %}"/>
 ```
 
-## views.py: make Django recognize your webpage
+# views.py: make Django recognize your webpage
 Django works with **views** and can be found in the following directory:
 ```
 website/q_answering/views.py
